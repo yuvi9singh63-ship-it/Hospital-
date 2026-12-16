@@ -1,0 +1,17 @@
+# Hospital- end-to-end project
+"I built an Interactive Hospital Emergency Room Dashboard in Advanced Excel to analyze patient flow and operational efficiency. Using structured data cleaning and dynamic slicers, I tracked patient demographics (54% Male, 46% Female), departmental referrals across General Practice, Orthopedics, and Neurology, and an average satisfaction score of 5.18—ultimately surfacing a 61% wait-time delay rate to help pinpoint where emergency room bottlenecks occur."
+Patient Demographics: Segmented emergency room admissions by gender, showing 54% Male and 46% Female patients.
+## Data Set 
+- <a href= " https://github.com/yuvi9singh63-ship-it/Hospital-/blob/main/End%20to%20End%20Project%20of%20Excel%20(Hospital).xlsx "
+ Data set View <a/>
+
+## Dashboard view
+"https://github.com/yuvi9singh63-ship-it/Hospital-/blob/main/Screenshot%202026-02-22%20144726.png"
+
+Wait-Time & Attend Status: Highlighted a major operational bottleneck with a 61% Delay rate compared to 39% On Time admissions.
+
+Departmental Referrals: Tracked patient routing across key specialties, including General Practice, Orthopedics, and Neurology.
+
+Patient Satisfaction: Measured overall service quality, capturing an average satisfaction score of 5.18.
+
+Interactive UI/UX: Built dynamic, slicer-based filtering in Excel so users can slice and cross-check metrics across departments and patient groups in real time.
